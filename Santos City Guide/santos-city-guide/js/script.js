@@ -309,3 +309,38 @@ if (form) {
     }
   });
 }
+
+
+/* ---------- 8. Simple analytics - page visit counter (all pages) ----------
+   Counts how many times each page was opened in this browser.
+   The numbers are saved in localStorage as an object, for example
+   { "index.html": 3, "attractions.html": 5 }. */
+
+function getPageViews() {
+  const saved = localStorage.getItem('santosPageViews');
+  if (saved === null) {
+    return {}; // nothing saved yet - empty object
+  }
+  return JSON.parse(saved);
+}
+
+// the file name of the current page, e.g. "about.html"
+let pageName = window.location.pathname.split('/').pop();
+if (pageName === '') {
+  pageName = 'index.html';
+}
+
+// add 1 to the counter of this page and save it again
+const pageViews = getPageViews();
+pageViews[pageName] = (pageViews[pageName] || 0) + 1;
+localStorage.setItem('santosPageViews', JSON.stringify(pageViews));
+
+// show the result in the footer
+const copyright = document.querySelector('.copyright');
+
+if (copyright) {
+  const visitsMsg = document.createElement('p');
+  visitsMsg.classList.add('visits');
+  visitsMsg.innerText = 'You have visited this page ' + pageViews[pageName] + ' time(s).';
+  copyright.appendChild(visitsMsg);
+}
