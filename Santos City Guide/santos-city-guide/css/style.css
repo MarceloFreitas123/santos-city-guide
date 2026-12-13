@@ -421,8 +421,9 @@ footer a:hover {
   margin: 5px 0;
 }
 
-.social-links {
-  margin-top: 10px;
+/* Simple analytics - page visit counter (added by JavaScript) */
+.visits {
+  color: #f2b134;
 }
 
 .copyright {
