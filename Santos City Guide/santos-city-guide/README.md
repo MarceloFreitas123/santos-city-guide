@@ -54,7 +54,17 @@ santos-city-guide/
 ## Testing
 
 Pages were tested in Google Chrome (Developer Tools device view) and audited with Lighthouse.
+All pages pass the W3C HTML and CSS validators with no errors.
 Before/after screenshots are in the `evidence` folder.
+
+| Screenshot | What it shows |
+|------------|---------------|
+| Problem1.png | Best Practices 96 – "Browser errors were logged to the console": `favicon.ico` returned 404. |
+| Problem1-overview.png | Lighthouse scores before the fix (100 / 100 / 96 / 100). |
+| Fix1.png | After adding `favicon.svg` and a `<link rel="icon">` to every page: 100 / 100 / 100 / 100. |
+
+The Accessibility score was already 100 on the first audit, because the pages were built with
+semantic HTML, `alt` text, form labels, ARIA attributes, visible focus outlines and good colour contrast.
 
 ## Image credits
 
