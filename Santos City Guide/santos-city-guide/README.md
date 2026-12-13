@@ -47,6 +47,9 @@ santos-city-guide/
 - **Accessibility** – semantic HTML, `alt` text, labels, `lang="en"`, focus outlines,
   ARIA attributes (`aria-expanded`, `aria-pressed`, `aria-current`).
 - **SEO** – unique titles, meta descriptions and Open Graph tags on every page.
+- **Simple analytics** – a page visit counter saved with `localStorage`; the footer shows
+  how many times the visitor has opened each page.
+- **Favicon** – a small SVG icon in the site colours, shown in the browser tab.
 
 ## Testing
 
