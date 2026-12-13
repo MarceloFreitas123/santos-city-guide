@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="800" viewBox="0 0 1440 800">
+<defs></defs>
+<rect width="1440" height="800" fill="#f6efe3"/>
+<path id="header" d="M120.0,0.0 H1320.0 Q1320.0,0.0 1320.0,0.0 V48.0 Q1320.0,56.0 1312.0,56.0 H128.0 Q120.0,56.0 120.0,48.0 V0.0 Q120.0,0.0 120.0,0.0 Z" fill="#0a3d62"/>
+<text x="135.0" y="37.0" font-family="Arial" font-size="24" fill="#ffffff" font-weight="bold">Santos City Guide</text>
+<text x="807.9" y="34.0" font-family="Arial" font-size="16" fill="#ffffff" font-weight="bold">Home</text>
+<line x1="863.0" y1="16.0" x2="863.0" y2="40.0" stroke="#1e6f9f" stroke-width="1"/>
+<text x="873.0" y="34.0" font-family="Arial" font-size="16" fill="#ffffff" font-weight="bold">Attractions</text>
+<line x1="971.5" y1="16.0" x2="971.5" y2="40.0" stroke="#1e6f9f" stroke-width="1"/>
+<text x="981.5" y="34.0" font-family="Arial" font-size="16" fill="#ffffff" font-weight="bold">About Santos</text>
+<line x1="1095.8" y1="16.0" x2="1095.8" y2="40.0" stroke="#1e6f9f" stroke-width="1"/>
+<text x="1105.8" y="34.0" font-family="Arial" font-size="16" fill="#ffffff" font-weight="bold">My Places (2)</text>
+<line x1="1225.6" y1="16.0" x2="1225.6" y2="40.0" stroke="#1e6f9f" stroke-width="1"/>
+<text x="1235.6" y="34.0" font-family="Arial" font-size="16" fill="#f2b134" font-weight="bold" text-decoration="underline">Contact</text>
+<text x="135.0" y="104.0" font-family="Arial" font-size="24" fill="#0a3d62" font-weight="bold">Contact us</text>
+<text x="135.0" y="145.6" font-family="Arial" font-size="16" fill="#222222">Have a question about visiting Santos? Send us a message.</text>
+<text x="369.0" y="205.0" font-family="Arial" font-size="16" fill="#222222">Name:</text>
+<rect x="519.0" y="183.0" width="552.0" height="56.0" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1"/>
+<text x="534.0" y="215.6" font-family="Arial" font-size="16" fill="#222222">Maria Silva</text>
+<text x="369.0" y="291.0" font-family="Arial" font-size="16" fill="#222222">Email:</text>
+<rect x="519.0" y="269.0" width="552.0" height="56.0" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1"/>
+<text x="534.0" y="301.6" font-family="Arial" font-size="16" fill="#222222">maria@</text>
+<text x="369.0" y="377.0" font-family="Arial" font-size="16" fill="#222222">Phone (optional):</text>
+<rect x="519.0" y="355.0" width="552.0" height="56.0" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1"/>
+<text x="369.0" y="463.0" font-family="Arial" font-size="16" fill="#222222">Message:</text>
+<rect x="519.0" y="441.0" width="552.0" height="150.0" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1"/>
+<text x="534.0" y="473.6" font-family="Arial" font-size="16" fill="#222222">Hello! What is the best time of year to visit Santos?</text>
+<text x="369.0" y="626.0" font-family="Arial" font-size="16" fill="#b00020" font-weight="bold">Please enter a valid email address.</text>
+<rect x="934.0" y="646.0" width="137.0" height="54.0" rx="6" fill="#0a3d62"/>
+<text x="1002.5" y="678.0" font-family="Arial" font-size="16" fill="#ffffff" text-anchor="middle">Send message</text>
+<line x1="135.0" y1="730.0" x2="1305.0" y2="730.0" stroke="#cccccc" stroke-width="1"/>
+<text x="720.0" y="758.0" font-family="Arial" font-size="12.8" fill="#222222" font-style="italic" text-anchor="middle">© 2026 Santos City Guide – Page maintained by Marcelo Freitas</text>
+<text x="720.0" y="780.0" font-family="Arial" font-size="12.8" fill="#222222" font-style="italic" text-anchor="middle">CPU4104 Web Development – Global Banking School</text>
+</svg>

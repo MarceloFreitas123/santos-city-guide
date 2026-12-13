@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Places :: Santos City Guide</title>
+  <meta name="description" content="Your saved favourite places in Santos.">
+  <!-- Open Graph tags (SEO / social media sharing) -->
+  <meta property="og:title" content="My Places :: Santos City Guide">
+  <meta property="og:description" content="Your saved favourite places in Santos.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../media/images/praia-gonzaga.jpg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div id="logo">
+        <h1><a href="index.html">Santos City Guide</a></h1>
+        <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </div>
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attractions.html">Attractions</a></li>
+          <li><a href="about.html">About Santos</a></li>
+          <li class="currentPage"><a href="favourites.html" aria-current="page">My Places (<span class="favCount">0</span>)</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>My Places</h2>
+        <p>You have <strong><span class="favCount">0</span></strong> saved attraction(s).</p>
+        <p id="emptyMsg">You have not saved any places yet. Go to <a href="attractions.html">Attractions</a> and click "Add to favourites".</p>
+        <div class="card-list" id="favList"></div>
+      </section>
+    </main>
+
+    <!-- Footer / Contact Us -->
+    <footer>
+      <div class="footer-content">
+        <h3>Contact Us</h3>
+        <p>Email: <a href="mailto:info@santoscityguide.com">info@santoscityguide.com</a></p>
+        <p>Phone: <a href="tel:+551332001234">+55 13 3200-1234</a></p>
+        <p>Address: Avenida Ana Costa, 482 &ndash; Gonzaga, Santos &ndash; SP, 11060-002, Brazil</p>
+        <div class="social-links">
+          <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2026 Santos City Guide. All rights reserved.</p>
+        <p>Page maintained by Marcelo Freitas &ndash; CPU4104 Web Development &ndash; Global Banking School</p>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

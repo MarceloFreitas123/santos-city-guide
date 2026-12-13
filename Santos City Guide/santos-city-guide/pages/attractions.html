@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attractions :: Santos City Guide</title>
+  <meta name="description" content="The top attractions in Santos: Beach Garden, Coffee Museum, Monte Serrat, Pele Museum and more.">
+  <!-- Open Graph tags (SEO / social media sharing) -->
+  <meta property="og:title" content="Attractions :: Santos City Guide">
+  <meta property="og:description" content="The top attractions in Santos: Beach Garden, Coffee Museum, Monte Serrat, Pele Museum and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../media/images/praia-gonzaga.jpg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div id="logo">
+        <h1><a href="index.html">Santos City Guide</a></h1>
+        <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </div>
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="currentPage"><a href="attractions.html" aria-current="page">Attractions</a></li>
+          <li><a href="about.html">About Santos</a></li>
+          <li><a href="favourites.html">My Places (<span class="favCount">0</span>)</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Attractions in Santos</h2>
+        <p>Search by name or choose a category. Save the places you like to <a href="favourites.html">My Places</a>.</p>
+
+        <div class="toolbar">
+          <div class="search">
+            <label for="searchBox">Search attractions</label>
+            <input type="text" id="searchBox" placeholder="e.g. museum, beach, Pel&eacute;">
+          </div>
+          <div class="filters" role="group" aria-label="Filter by category">
+            <button class="filterBtn active" data-category="all">All</button>
+            <button class="filterBtn" data-category="landmark">Landmark</button>
+            <button class="filterBtn" data-category="museum">Museum</button>
+            <button class="filterBtn" data-category="nature">Nature</button>
+            <button class="filterBtn" data-category="culture">Culture</button>
+            <button class="filterBtn" data-category="food">Food</button>
+          </div>
+        </div>
+
+        <p id="resultsMsg" aria-live="polite"></p>
+
+        <div class="card-list">
+        <article class="card" id="beach-garden" data-category="nature">
+          <img src="../media/images/praia-aparecida.jpg" alt="Beach Garden lawn and trees on the Santos seafront" width="600" height="400" class="resize-img">
+          <div class="card-body">
+            <h3>Beach Garden</h3>
+            <p class="category">Nature</p>
+            <p class="location">Location: Seafront (José Menino to Ponta da Praia)</p>
+            <p>The largest beachfront garden in the world, stretching about 5 km along the seafront.</p>
+            <div class="details" id="details-beach-garden" hidden>
+              <p>Recognised by the Guinness World Records, the garden has flower beds, palm trees, cycle paths and statues. Walk or cycle along it at sunset for the best views of the bay.</p>
+              <p><strong>Visitor tip:</strong> Free entry. Open every day.</p>
+            </div>
+            <div class="card-buttons">
+              <button class="btn detailsBtn" aria-expanded="false" aria-controls="details-beach-garden">View Details</button>
+              <button class="btn favBtn" aria-pressed="false">Add to favourites</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="coffee-museum" data-category="museum">
+          <img src="../media/images/bolsa-do-cafe.jpg" alt="Trading hall of the old Coffee Exchange, now the Coffee Museum" width="600" height="400" class="resize-img">
+          <div class="card-body">
+            <h3>Coffee Museum</h3>
+            <p class="category">Museum</p>
+            <p class="location">Location: Historic Centre</p>
+            <p>A museum about the history of coffee inside the old Official Coffee Exchange building.</p>
+            <div class="details" id="details-coffee-museum" hidden>
+              <p>The building opened in 1922, when Santos was the main port for exporting Brazilian coffee. Visit the trading hall with its painted ceiling and try a coffee in the museum caf&eacute;.</p>
+              <p><strong>Visitor tip:</strong> Check opening times on the official website before you visit.</p>
+            </div>
+            <div class="card-buttons">
+              <button class="btn detailsBtn" aria-expanded="false" aria-controls="details-coffee-museum">View Details</button>
+              <button class="btn favBtn" aria-pressed="false">Add to favourites</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="monte-serrat" data-category="landmark">
+          <img src="../media/images/monte-serrat.jpg" alt="Monte Serrat in Santos" width="600" height="400" class="resize-img">
+          <div class="card-body">
+            <h3>Monte Serrat</h3>
+            <p class="category">Landmark</p>
+            <p class="location">Location: Centre</p>
+            <p>A hill with a panoramic view of the city, reached by a historic funicular railway.</p>
+            <div class="details" id="details-monte-serrat" hidden>
+              <p>The funicular has carried visitors to the top since the 1920s. At the summit there is a small chapel and a viewpoint over the port, the beaches and the island.</p>
+              <p><strong>Visitor tip:</strong> Go on a clear day for the best photos.</p>
+            </div>
+            <div class="card-buttons">
+              <button class="btn detailsBtn" aria-expanded="false" aria-controls="details-monte-serrat">View Details</button>
+              <button class="btn favBtn" aria-pressed="false">Add to favourites</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="pele-museum" data-category="museum">
+          <img src="../media/images/santos-benfica-1962.jpg" alt="Santos FC and Benfica players lined up before the 1962 Intercontinental Cup final" width="600" height="400" class="resize-img">
+          <div class="card-body">
+            <h3>Pel&eacute; Museum</h3>
+            <p class="category">Museum</p>
+            <p class="location">Location: Valongo, Historic Centre</p>
+            <p>A museum dedicated to Pel&eacute;, the footballer who made Santos famous around the world.</p>
+            <div class="details" id="details-pele-museum" hidden>
+              <p>The museum shows trophies, shirts, photos and videos from Pel&eacute;'s career. It is in a restored 19th-century building in the Valongo area.</p>
+              <p><strong>Visitor tip:</strong> Combine it with the tourist tram, which stops nearby.</p>
+            </div>
+            <div class="card-buttons">
+              <button class="btn detailsBtn" aria-expanded="false" aria-controls="details-pele-museum">View Details</button>
+              <button class="btn favBtn" aria-pressed="false">Add to favourites</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="aquarium" data-category="nature">
+          <img src="../media/images/aquarium.jpg" alt="Santos Aquarium in Santos" width="600" height="400" class="resize-img">
+          <div class="card-body">
+            <h3>Santos Aquarium</h3>
+            <p class="category">Nature</p>
+            <p class="location">Location: Ponta da Praia</p>
+            <p>One of the oldest public aquariums in Brazil, with sea lions, penguins and local fish.</p>
+            <div class="details" id="details-aquarium" hidden>
+              <p>The aquarium is a great stop for families. It is next to the beach, so you can visit after a walk along the Beach Garden.</p>
+              <p><strong>Visitor tip:</strong> It can be busy at weekends &ndash; go early.</p>
+            </div>
+            <div class="card-buttons">
+              <button class="btn detailsBtn" aria-expanded="false" aria-controls="details-aquarium">View Details</button>
+              <button class="btn favBtn" aria-pressed="false">Add to favourites</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="tourist-tram" data-category="culture">
+          <img src="../media/images/tourist-tram.jpg" alt="Tourist Tram in Santos" width="600" height="400" class="resize-img">
+          <div class="card-body">
+            <h3>Tourist Tram</h3>
+            <p class="category">Culture</p>
+            <p class="location">Location: Historic Centre</p>
+            <p>A ride on a restored old tram through the streets of the historic centre.</p>
+            <div class="details" id="details-tourist-tram" hidden>
+              <p>The tram passes many historic buildings and squares. A guide explains the history of the city during the ride.</p>
+              <p><strong>Visitor tip:</strong> Short ride, ideal for a first visit to the centre.</p>
+            </div>
+            <div class="card-buttons">
+              <button class="btn detailsBtn" aria-expanded="false" aria-controls="details-tourist-tram">View Details</button>
+              <button class="btn favBtn" aria-pressed="false">Add to favourites</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="vila-belmiro" data-category="landmark">
+          <img src="../media/images/vila-belmiro.jpg" alt="Entrance of the Urbano Caldeira stadium at Vila Belmiro at night" width="600" height="400" class="resize-img">
+          <div class="card-body">
+            <h3>Vila Belmiro Stadium</h3>
+            <p class="category">Landmark</p>
+            <p class="location">Location: Vila Belmiro</p>
+            <p>The home stadium of Santos FC, one of the most famous football clubs in Brazil.</p>
+            <div class="details" id="details-vila-belmiro" hidden>
+              <p>Football fans can visit the stadium and the club's trophy room, where Pel&eacute;'s titles are on display.</p>
+              <p><strong>Visitor tip:</strong> Check the match calendar if you want to watch a game.</p>
+            </div>
+            <div class="card-buttons">
+              <button class="btn detailsBtn" aria-expanded="false" aria-controls="details-vila-belmiro">View Details</button>
+              <button class="btn favBtn" aria-pressed="false">Add to favourites</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="fish-market" data-category="food">
+          <img src="../media/images/fish-market.jpg" alt="Fish Market in Santos" width="600" height="400" class="resize-img">
+          <div class="card-body">
+            <h3>Fish Market</h3>
+            <p class="category">Food</p>
+            <p class="location">Location: Ponta da Praia</p>
+            <p>A traditional market where fishermen sell fresh fish and seafood every day.</p>
+            <div class="details" id="details-fish-market" hidden>
+              <p>Buy fresh seafood or eat at one of the restaurants nearby. You can also watch the big ships entering the port from the waterfront.</p>
+              <p><strong>Visitor tip:</strong> Arrive in the morning for the freshest fish.</p>
+            </div>
+            <div class="card-buttons">
+              <button class="btn detailsBtn" aria-expanded="false" aria-controls="details-fish-market">View Details</button>
+              <button class="btn favBtn" aria-pressed="false">Add to favourites</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="orchid-garden" data-category="nature">
+          <img src="../media/images/orchid-garden.jpg" alt="Orchid Garden in Santos" width="600" height="400" class="resize-img">
+          <div class="card-body">
+            <h3>Orchid Garden</h3>
+            <p class="category">Nature</p>
+            <p class="location">Location: José Menino</p>
+            <p>A park with tropical plants, orchids and free-roaming birds and small animals.</p>
+            <div class="details" id="details-orchid-garden" hidden>
+              <p>The Orquid&aacute;rio is a quiet green space close to the beach, perfect for a relaxing walk.</p>
+              <p><strong>Visitor tip:</strong> Good for children and nature lovers.</p>
+            </div>
+            <div class="card-buttons">
+              <button class="btn detailsBtn" aria-expanded="false" aria-controls="details-orchid-garden">View Details</button>
+              <button class="btn favBtn" aria-pressed="false">Add to favourites</button>
+            </div>
+          </div>
+        </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer / Contact Us -->
+    <footer>
+      <div class="footer-content">
+        <h3>Contact Us</h3>
+        <p>Email: <a href="mailto:info@santoscityguide.com">info@santoscityguide.com</a></p>
+        <p>Phone: <a href="tel:+551332001234">+55 13 3200-1234</a></p>
+        <p>Address: Avenida Ana Costa, 482 &ndash; Gonzaga, Santos &ndash; SP, 11060-002, Brazil</p>
+        <div class="social-links">
+          <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2026 Santos City Guide. All rights reserved.</p>
+        <p>Page maintained by Marcelo Freitas &ndash; CPU4104 Web Development &ndash; Global Banking School</p>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
